@@ -1,0 +1,6 @@
+{
+  "name": "Kronik Sejarah & Regulasi Indonesia (1945–Sekarang)",
+  "description": "Timeline interaktif peristiwa sejarah penting dan kronik keberlakuan undang-undang serta kebijakan pemerintah Republik Indonesia sejak 17 Agustus 1945.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

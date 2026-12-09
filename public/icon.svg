@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="128" fill="#991B1B"/>
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#7F1D1D" stroke="#D97706" stroke-width="4"/>
+  <circle cx="256" cy="256" r="160" fill="#FAF7F0"/>
+  <!-- Scales / Indonesian Constitution Symbol -->
+  <path d="M256 140v220M170 360h172" stroke="#991B1B" stroke-width="18" stroke-linecap="round"/>
+  <path d="M160 210h192" stroke="#991B1B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M160 210l-40 60h80z" fill="#D97706" stroke="#991B1B" stroke-width="8"/>
+  <path d="M352 210l-40 60h80z" fill="#D97706" stroke="#991B1B" stroke-width="8"/>
+  <circle cx="256" cy="140" r="14" fill="#D97706"/>
+</svg>
